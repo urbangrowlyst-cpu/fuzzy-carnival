@@ -9,8 +9,8 @@ import Link from "next/link"
 
 const reviewPagePrice = 4999
 const extraBranchPrice = 2000
-const loyalty6Price = 3499
-const loyalty12Price = 5999
+const loyalty6Price = 4999
+const loyalty12Price = 7999
 
 const rupees = (n: number) => `₹${n.toLocaleString("en-IN")}`
 const perMonth = (price: number, months: number) => `about ${rupees(Math.round(price / months))}/month`
